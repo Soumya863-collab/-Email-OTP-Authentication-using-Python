@@ -1,4 +1,4 @@
-# -Email-OTP-Authentication-using-Python
+
 # Email OTP Authentication using Python
 
 ## 📌 Project Overview
